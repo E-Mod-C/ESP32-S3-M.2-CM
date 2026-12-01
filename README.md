@@ -1,6 +1,3 @@
-# ESP32-S3-M.2
-A ful sized ESP32-S3 Dev Board with encryption key storage on an M.2 Footprint
-
 # ESP32-S3 M.2 (Key A) Development & Carrier Module
 
 A custom **4-layer M.2 Key A** development board powered by the **ESP32-S3-WROOM-1**, featuring onboard **USB-C**, hardware cryptographic authentication (**ATECC608B**), a dedicated **3.3V LDO regulator (LD1117)**, status LEDs, and full GPIO/I2C breakout to the M.2 edge connector.
