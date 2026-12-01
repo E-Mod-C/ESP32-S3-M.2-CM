@@ -1,2 +1,93 @@
 # ESP32-S3-M.2
 A ful sized ESP32-S3 Dev Board with encryption key storage on an M.2 Footprint
+
+# ESP32-S3 M.2 (Key A) Development & Carrier Module
+
+A custom **4-layer M.2 Key A** development board powered by the **ESP32-S3-WROOM-1**, featuring onboard **USB-C**, hardware cryptographic authentication (**ATECC608B**), a dedicated **3.3V LDO regulator (LD1117)**, status LEDs, and full GPIO/I2C breakout to the M.2 edge connector.
+
+Designed in **KiCad** by **An EMod Creation**.
+
+---
+
+## Key Features
+
+- **Microcontroller:** Espressif **ESP32-S3-WROOM-1** (Dual-core Xtensa LX7, Wi-Fi 802.11 b/g/n, Bluetooth 5 LE, native USB OTG)
+- **Form Factor:** Custom M.2 **Key A** edge-connector card (`0.8 mm` PCB thickness, widened upper component deck for full peripheral routing)
+- **Hardware Security:** Microchip **ATECC608B** CryptoAuthentication™ co-processor over I2C (`SDA` / `SCL`)
+- **Power Regulation:** Onboard **LD1117-3.3** LDO voltage regulator stepping `5V` USB-C `VBUS` down to `3.3V`
+- **Onboard Controls & Indicators:**
+  - Dedicated **`BOOT`** and **`RST`** tactile pushbuttons
+  - Power and status indicator LEDs (**`5V`**, **`3.3V`**, and **`WRK`** user status LED)
+  - Exposed test points (`TP1`–`TP9`) for `5V`, `3.3V`, `GND`, `TX`, `RX`, `SDA`, `SCL`, `EN`, and `BOOT`
+- **RF-Safe Layout:** Dedicated antenna keep-out zone across all copper layers underneath the ESP32-S3 PCB antenna
+
+---
+
+## Hardware Architecture & 4-Layer Stackup
+
+This board uses a **4-layer, `0.8 mm` FR-4 (`TG135`)** PCB stackup to maintain M.2 mechanical compatibility while providing clean power distribution and signal integrity:
+
+| Layer | Name | Assignment / Purpose |
+| :--- | :--- | :--- |
+| **Layer 1 (Top)** | `F.Cu` | Primary components (`ESP32-S3-WROOM-1`, `USB-C`, `ATECC608B`, `LD1117`, LEDs, buttons) + signal routing + `GND` pour |
+| **Layer 2 (Inner 1)** | `In1.Cu` | Solid `GND` reference plane |
+| **Layer 3 (Inner 2)** | `In2.Cu` | Dedicated `+3.3V` power plane |
+| **Layer 4 (Bottom)** | `B.Cu` | Secondary signal routing + bottom M.2 edge fingers + `GND` pour |
+
+---
+
+## Bill of Materials (BOM)
+
+| Designator | Component / Value | Package / Footprint | Notes |
+| :--- | :--- | :--- | :--- |
+| `U1` | **ESP32-S3-WROOM-1** | Module (`ESP32-S3-WROOM-1`) | Wi-Fi + BLE MCU with native USB (`IO19`/`IO20`) |
+| `U2` | **LD1117S33TR** (`3.3V` LDO) | `SOT-223` | Converts `5V` USB input to `3.3V` system rail |
+| `U3` | **ATECC608B-SSHDA** | `SOIC-8` | Hardware cryptographic element (I2C) |
+| `J1` | **USB Type-C Receptacle (16-Pin)** | SMD USB-C 2.0 | Native USB data (`D+`/`D-`) and `5V` power |
+| `J3` | **M.2 Key A Edge Connector** | `Bus_M.2_Socket_A` | Breakouts for `3.3V`, `GND`, `I2C`, and GPIOs |
+| `SW1`, `SW2` | Tactile Pushbuttons (`BOOT`, `RST`) | SMD Tactile Switch | Flash download mode & hardware reset |
+| `D1`–`D3` | Status LEDs (`5V`, `3.3V`, `WRK`) | `0805` / `0603` SMD | Power rail and programmable GPIO indicators |
+| `R1`–`R11` | Resistors (`10kΩ`, `5.1kΩ`, `1kΩ` / `330Ω`) | `0603` / `0805` SMD | USB-C `CC1`/`CC2` `5.1kΩ` pulldowns, I2C/EN pull-ups, LED current limiters |
+| `C1`–`C6` | Decoupling Capacitors (`10µF`, `100nF`) | `0603` / `0805` SMD | Regulator input/output bulk & IC bypass filtering |
+
+---
+
+## PCB Manufacturing Specifications (JLCPCB)
+
+If ordering bare PCBs from **JLCPCB** using the exported Gerber `.zip`:
+
+- **Layers:** `4`
+- **PCB Thickness:** `0.8 mm` *(Required for M.2 edge connector fit)*
+- **Base Material:** `FR-4 TG135`
+- **Surface Finish:** `LeadFree HASL` (or `ENIG` for gold-plated edge fingers)
+- **Outer / Inner Copper Weight:** `1 oz` outer / `0.5 oz` inner
+- **Min Track / Spacing:** `0.127 mm` (`5 mil`)
+- **Min Via Hole / Diameter:** `0.3 mm` / `0.45 mm`
+
+---
+
+## Assembly Notes
+
+- **Reflow Soldering:** Can be assembled using a mini hotplate with low-temperature bismuth solder paste (`Sn42/Bi58`, `138°C`)—no stencil required. Apply only 4–5 pinhead-sized dots of paste to `U1`'s central thermal ground pad (`Pad 41`) so the module sits flat on its outer castellated pads.
+- **USB-C & Switches:** Hand-solder or briefly reflow `J1` (USB-C) and the `BOOT`/`RST` tactile switches last to avoid overheating plastic housings.
+- **M.2 Slot Safety Warning:** Although this board uses a physical **M.2 Key A** edge connector, its pinout is custom for **3.3V / GPIO / I2C carrier boards**—do **not** insert it into a standard PC Wi-Fi/NVMe M.2 motherboard slot unless your host backplane matches this custom pinout.
+
+---
+
+## Repository Structure
+
+```text
+├── hardware/
+│   ├── Esp32 S3 M.2 4 layer.kicad_pro   # KiCad project file
+│   ├── Esp32 S3 M.2 4 layer.kicad_sch   # Schematic
+│   ├── Esp32 S3 M.2 4 layer.kicad_pcb   # 4-layer PCB layout
+│   └── gerbers/                         # Manufacturing Gerber & Excellon drill files
+├── firmware/                            # ESP-IDF / Arduino / PlatformIO firmware
+└── README.md
+```
+
+---
+
+## License
+
+Open-source hardware — feel free to fork, modify, and adapt for your own carrier boards.
