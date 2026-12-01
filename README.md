@@ -6,7 +6,7 @@ Designed in **KiCad** by **EMod**.
 
 ---
 
-##DISCLAMER: This is still in the prototyping stage, functionality cannot be confirmed altho actual PCB test are incoming in the near future.
+## DISCLAMER: This is still in the prototyping stage, functionality cannot be confirmed altho actual PCB test are incoming in the near future.
 
 ---
 
