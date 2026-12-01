@@ -55,6 +55,14 @@ This board uses a **4-layer, `0.8 mm` FR-4 (`TG135`)** PCB stackup to maintain M
 | `C1`–`C6` | Decoupling Capacitors (`10µF`, `100nF`) | `0603` / `0805` SMD | Regulator input/output bulk & IC bypass filtering |
 
 ---
+<img width="568" height="564" alt="Screenshot 2026-12-01 171459" src="https://github.com/user-attachments/assets/c4bc93ed-9f23-426f-b143-e128dcc322d8" />
+
+<img width="786" height="262" alt="Screenshot 2026-12-01 171516" src="https://github.com/user-attachments/assets/028b7831-8ab9-45d1-8923-82e43783abb2" />
+
+<img width="283" height="595" alt="Screenshot 2026-12-01 171509" src="https://github.com/user-attachments/assets/fa04380b-ef8f-46bb-9ff3-0c9f4a923714" />
+<img width="263" height="598" alt="Screenshot 2026-12-01 171530" src="https://github.com/user-attachments/assets/3dd8b3a7-b5ec-400a-b4fc-0f00f74d8796" />
+
+---
 
 ## PCB Manufacturing Specifications (JLCPCB)
 
