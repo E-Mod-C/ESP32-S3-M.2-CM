@@ -35,6 +35,10 @@ This board uses a **4-layer, `0.8 mm` FR-4 (`TG135`)** PCB stackup to maintain M
 | **Layer 4 (Bottom)** | `B.Cu` | Secondary signal routing + bottom M.2 edge fingers + `GND` pour |
 
 ---
+<img width="443" height="678" alt="image" src="https://github.com/user-attachments/assets/2e44dff7-a632-4d8f-8143-3374920756d0" />
+<img width="303" height="654" alt="image" src="https://github.com/user-attachments/assets/75bd9eeb-406f-4aef-a4ff-1eeeb3874c2b" />
+
+---
 
 ## Bill of Materials (BOM)
 
