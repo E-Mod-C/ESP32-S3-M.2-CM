@@ -1,4 +1,4 @@
-<img width="568" height="564" alt="Screenshot 2026-12-01 171459" src="https://github.com/user-attachments/assets/fe79fbcd-0ced-48a3-8bee-58d9d62cc77a" /># ESP32-S3 M.2 (Key A) Development & Carrier Module
+# ESP32-S3 M.2 (Key A) Development & Carrier Module
 
 A custom **4-layer M.2 Key A** development board powered by the **ESP32-S3-WROOM-1**, featuring onboard **USB-C**, hardware cryptographic authentication (**ATECC608B**), a dedicated **3.3V LDO regulator (LD1117)**, status LEDs, and full GPIO/I2C breakout to the M.2 edge connector.
 
@@ -20,6 +20,7 @@ Designed in **KiCad** by **EMod**.
 
 ---
 <img width="568" height="564" alt="Screenshot 2026-12-01 171459" src="https://github.com/user-attachments/assets/3f230430-b198-432a-8498-a9a19f88f86f" />
+
 ---
 
 ## Hardware Architecture & 4-Layer Stackup
