@@ -106,4 +106,4 @@ If ordering bare PCBs from **JLCPCB** using the exported Gerber `.zip`:
 
 ## License
 
-Open-source hardware — feel free to fork, modify, and adapt for your own carrier boards.
+Open-source hardware under MIT liscence — feel free to fork, modify, and adapt for your own carrier boards.
