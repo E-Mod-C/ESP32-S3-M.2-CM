@@ -2,7 +2,11 @@
 
 A custom **4-layer M.2 Key A** development board powered by the **ESP32-S3-WROOM-1**, featuring onboard **USB-C**, hardware cryptographic authentication (**ATECC608B**), a dedicated **3.3V LDO regulator (LD1117)**, status LEDs, and full GPIO/I2C breakout to the M.2 edge connector.
 
-Designed in **KiCad** by **EMod**.    DISCLAMER: This is still in the prototyping stage, functionality cannot be confirmed altho actual PCB test are incoming in the near future.
+Designed in **KiCad** by **EMod**.    
+
+---
+
+##DISCLAMER: This is still in the prototyping stage, functionality cannot be confirmed altho actual PCB test are incoming in the near future.
 
 ---
 
