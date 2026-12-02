@@ -85,6 +85,11 @@ If ordering bare PCBs from **JLCPCB** using the exported Gerber `.zip`:
 - **Min Via Hole / Diameter:** `0.3 mm` / `0.45 mm`
 
 ---
+## PCB schematic layout
+
+<img width="1146" height="789" alt="image" src="https://github.com/user-attachments/assets/3d79878c-8f16-44e5-8ccb-dea42fd5e090" />
+
+---
 
 ## Assembly Notes
 
