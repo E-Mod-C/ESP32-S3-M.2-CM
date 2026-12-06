@@ -99,19 +99,22 @@ If ordering bare PCBs from **JLCPCB** using the exported Gerber `.zip`:
 
 ---
 
-## Repository Structure
+# ESP32-S3 M.2 Compute Module Test Breakout Board
 
-```text
-├── hardware/
-│   ├── Esp32 S3 M.2 4 layer.kicad_pro   # KiCad project file
-│   ├── Esp32 S3 M.2 4 layer.kicad_sch   # Schematic
-│   ├── Esp32 S3 M.2 4 layer.kicad_pcb   # 4-layer PCB layout
-│   └── gerbers/                         # Manufacturing Gerber & Excellon drill files
-├── firmware/                            # ESP-IDF / Arduino / PlatformIO firmware
-└── README.md
-```
+A custom test jig to probe induvidual pins from the M.2 CM
 
 ---
+
+## Hardware Architecture 
+
+---
+
+<img width="539" height="851" alt="image" src="https://github.com/user-attachments/assets/c600f716-e715-43a4-b09a-26fc3ad4baeb" />
+
+<img width="949" height="848" alt="image" src="https://github.com/user-attachments/assets/323673c1-0563-4282-8070-b36c6651d651" />  <img width="494" height="823" alt="image" src="https://github.com/user-attachments/assets/22015ba1-ea26-4568-9224-7f360f26e2ab" />
+
+---
+
 
 ## License
 
