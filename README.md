@@ -103,17 +103,23 @@ If ordering bare PCBs from **JLCPCB** using the exported Gerber `.zip`:
 
 A custom test jig to probe induvidual pins from the M.2 CM
 
+## DISCLAMER: This is still in the prototyping stage, functionality cannot be confirmed altho actual PCB test are incoming in the near future.
+
 ---
 
 ## Hardware Architecture 
 
----
-
 <img width="539" height="851" alt="image" src="https://github.com/user-attachments/assets/c600f716-e715-43a4-b09a-26fc3ad4baeb" />  
 
-<img width="949" height="848" alt="image" src="https://github.com/user-attachments/assets/323673c1-0563-4282-8070-b36c6651d651" /> 
+---
+
+## PCB 
+
+<img width="335" height="627" alt="image" src="https://github.com/user-attachments/assets/57a1565c-a5c6-427e-b4fb-1818a9f0440d" />
 
 ---
+
+
 
 
 ## License
