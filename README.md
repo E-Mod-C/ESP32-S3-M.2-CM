@@ -87,7 +87,7 @@ If ordering bare PCBs from **JLCPCB** using the exported Gerber `.zip`:
 ---
 ## PCB schematic layout
 
-<img width="1146" height="789" alt="image" src="https://github.com/user-attachments/assets/3d79878c-8f16-44e5-8ccb-dea42fd5e090" />
+<img width="1125" height="773" alt="image" src="https://github.com/user-attachments/assets/a952c586-2855-421a-a214-77b1724b7574" />
 
 ---
 
